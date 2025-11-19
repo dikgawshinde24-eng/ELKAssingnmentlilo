@@ -1,0 +1,145 @@
+{
+    "lilo_products": {
+      "mappings": {
+        "properties": {
+          "_fingerprint": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          },
+          "attributes": {
+            "type": "nested",
+            "properties": {
+              "attr_key": {
+                "type": "keyword"
+              },
+              "attr_value": {
+                "type": "text",
+                "analyzer": "standard_lower"
+              },
+              "normalized_numeric": {
+                "type": "double"
+              },
+              "normalized_unit": {
+                "type": "keyword"
+              }
+            }
+          },
+          "categories": {
+            "type": "keyword"
+          },
+          "currency": {
+            "type": "keyword"
+          },
+          "description": {
+            "type": "text",
+            "analyzer": "standard_lower"
+          },
+          "orders_count": {
+            "type": "integer"
+          },
+          "price": {
+            "type": "double"
+          },
+          "product_id": {
+            "type": "keyword"
+          },
+          "raw": {
+            "properties": {
+              "_id": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 256
+                  }
+                }
+              },
+              "bulk_pack_size": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 256
+                  }
+                }
+              },
+              "category": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 256
+                  }
+                }
+              },
+              "inventory_status": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 256
+                  }
+                }
+              },
+              "region_availability": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 256
+                  }
+                }
+              },
+              "sku": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 256
+                  }
+                }
+              },
+              "supplier_rating": {
+                "type": "float"
+              },
+              "unit_of_measure": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 256
+                  }
+                }
+              }
+            }
+          },
+          "stock": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword"
+              }
+            },
+            "analyzer": "standard_lower"
+          },
+          "total_qty": {
+            "type": "long"
+          },
+          "total_revenue": {
+            "type": "float"
+          },
+          "vendor": {
+            "type": "keyword"
+          }
+        }
+      }
+    }
+  }
