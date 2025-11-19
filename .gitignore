@@ -16,7 +16,7 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 Output ScreenShot/.ipynb_checkpoints
-
+.idea/
 # Local data/output
 
 Output ScreenShot/
